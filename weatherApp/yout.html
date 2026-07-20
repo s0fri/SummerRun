@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="60">
+    <title>Weather App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="yout.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+
+    <div class="card">
+
+        <!-- Search Box -->
+        <div class="search">
+            <input type="text" placeholder="Enter city name" spellcheck="false">
+
+            <button>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+        <div class="error">
+            <p>Invalid city name</p>
+        </div>
+
+        <!-- Weather Information -->
+        <div class="weather">
+            
+            <img src="images/rain.png" class="weather-icon"></img>
+            
+
+            <h1 class="temp">22°C</h1>
+            <h2 class="city">New York</h2>
+
+            <div class="details">
+
+                <!-- Humidity -->
+                <div class="col">
+                    <img src="images/humedity.png" class="weather-icon" id="medity">
+
+                    <div>
+                        <p class="midity"></p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+
+                <!-- Wind Speed -->
+                <div class="col">
+                    <img src="images/windico.png" class="weather-icon" id=wind></img>
+
+                    <div>
+                        <p class="wind"></p>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
